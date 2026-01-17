@@ -1,0 +1,170 @@
+#EXTM3U 
+#EXTVLCOPT:http-reconnect=true
+#EXTINF:-1 tvg-chno="61200" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:EF10:421:1:C00000:0:0:0:" tvg-name="RTL HD",RTL HD
+#EXTVLCOPT:program=61200
+http://192.168.178.86:8001/1:0:19:EF10:421:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="61205" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:EF15:421:1:C00000:0:0:0:" tvg-name="RTLZWEI HD",RTLZWEI HD
+#EXTVLCOPT:program=61205
+http://192.168.178.86:8001/1:0:19:EF15:421:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="61301" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:EF75:3F9:1:C00000:0:0:0:" tvg-name="ProSieben HD",ProSieben HD
+#EXTVLCOPT:program=61301
+http://192.168.178.86:8001/1:0:19:EF75:3F9:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="61300" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:EF74:3F9:1:C00000:0:0:0:" tvg-name="SAT.1 HD",SAT.1 HD
+#EXTVLCOPT:program=61300
+http://192.168.178.86:8001/1:0:19:EF74:3F9:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="61302" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:EF76:3F9:1:C00000:0:0:0:" tvg-name="kabel eins HD",kabel eins HD
+#EXTVLCOPT:program=61302
+http://192.168.178.86:8001/1:0:19:EF76:3F9:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="10301" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:283D:3FB:1:C00000:0:0:0:" tvg-name="Das Erste HD",Das Erste HD
+#EXTVLCOPT:program=10301
+http://192.168.178.86:8001/1:0:19:283D:3FB:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="11110" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:2B66:3F3:1:C00000:0:0:0:" tvg-name="ZDF HD",ZDF HD
+#EXTVLCOPT:program=11110
+http://192.168.178.86:8001/1:0:19:2B66:3F3:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="10327" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:2857:401:1:C00000:0:0:0:" tvg-name="NDR FS NDS HD",NDR FS NDS HD
+#EXTVLCOPT:program=10327
+http://192.168.178.86:8001/1:0:19:2857:401:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="28338" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:6EB2:3FD:1:C00000:0:0:0:" tvg-name="WDR HD Düsseldorf",WDR HD Düsseldorf
+#EXTVLCOPT:program=28338
+http://192.168.178.86:8001/1:0:19:6EB2:3FD:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="61303" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:EF77:3F9:1:C00000:0:0:0:" tvg-name="SIXX HD",SIXX HD
+#EXTVLCOPT:program=61303
+http://192.168.178.86:8001/1:0:19:EF77:3F9:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="61204" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:EF14:421:1:C00000:0:0:0:" tvg-name="ntv HD",ntv HD
+#EXTVLCOPT:program=61204
+http://192.168.178.86:8001/1:0:19:EF14:421:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="61201" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:EF11:421:1:C00000:0:0:0:" tvg-name="VOX HD",VOX HD
+#EXTVLCOPT:program=61201
+http://192.168.178.86:8001/1:0:19:EF11:421:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="5402" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:151A:455:1:C00000:0:0:0:" tvg-name="DMAX HD",DMAX HD
+#EXTVLCOPT:program=5402
+http://192.168.178.86:8001/1:0:19:151A:455:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="11130" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:2B7A:3F3:1:C00000:0:0:0:" tvg-name="zdf_neo HD",zdf_neo HD
+#EXTVLCOPT:program=11130
+http://192.168.178.86:8001/1:0:19:2B7A:3F3:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="11170" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:2BA2:3F2:1:C00000:0:0:0:" tvg-name="ZDFinfo HD",ZDFinfo HD
+#EXTVLCOPT:program=11170
+http://192.168.178.86:8001/1:0:19:2BA2:3F2:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="61304" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:EF78:3F9:1:C00000:0:0:0:" tvg-name="Pro7 MAXX HD",Pro7 MAXX HD
+#EXTVLCOPT:program=61304
+http://192.168.178.86:8001/1:0:19:EF78:3F9:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="11951" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:2EAF:411:1:C00000:0:0:0:" tvg-name="NITRO HD",NITRO HD
+#EXTVLCOPT:program=11951
+http://192.168.178.86:8001/1:0:19:2EAF:411:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="12500" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:30D4:413:1:C00000:0:0:0:" tvg-name=".",.
+#EXTVLCOPT:program=12500
+http://192.168.178.86:8001/1:0:19:30D4:413:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="10376" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:2888:40F:1:C00000:0:0:0:" tvg-name="ONE HD",ONE HD
+#EXTVLCOPT:program=10376
+http://192.168.178.86:8001/1:0:19:2888:40F:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="10100" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:2774:409:1:C00000:0:0:0:" tvg-name="TLC HD",TLC HD
+#EXTVLCOPT:program=10100
+http://192.168.178.86:8001/1:0:19:2774:409:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="10303" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:283F:3FB:1:C00000:0:0:0:" tvg-name="SWR BW HD",SWR BW HD
+#EXTVLCOPT:program=10303
+http://192.168.178.86:8001/1:0:19:283F:3FB:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="10355" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:2873:425:1:C00000:0:0:0:" tvg-name="hr-fernsehen HD",hr-fernsehen HD
+#EXTVLCOPT:program=10355
+http://192.168.178.86:8001/1:0:19:2873:425:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="10351" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:286F:425:1:C00000:0:0:0:" tvg-name="rbb Berlin HD",rbb Berlin HD
+#EXTVLCOPT:program=10351
+http://192.168.178.86:8001/1:0:19:286F:425:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="5505" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:1581:41F:1:C00000:0:0:0:" tvg-name="SPORT1 HD",SPORT1 HD
+#EXTVLCOPT:program=5505
+http://192.168.178.86:8001/1:0:19:1581:41F:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="11931" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:2E9B:411:1:C00000:0:0:0:" tvg-name="SUPER RTL HD",SUPER RTL HD
+#EXTVLCOPT:program=11931
+http://192.168.178.86:8001/1:0:19:2E9B:411:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="5500" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:157C:41F:1:C00000:0:0:0:" tvg-name="Disney Channel HD",Disney Channel HD
+#EXTVLCOPT:program=5500
+http://192.168.178.86:8001/1:0:19:157C:41F:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="11160" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:2B98:3F2:1:C00000:0:0:0:" tvg-name="KiKA HD",KiKA HD
+#EXTVLCOPT:program=11160
+http://192.168.178.86:8001/1:0:19:2B98:3F2:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="5401" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:1519:455:1:C00000:0:0:0:" tvg-name="TELE 5 HD",TELE 5 HD
+#EXTVLCOPT:program=5401
+http://192.168.178.86:8001/1:0:19:1519:455:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="5503" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:157F:41F:1:C00000:0:0:0:" tvg-name="Deluxe Music HD",Deluxe Music HD
+#EXTVLCOPT:program=5503
+http://192.168.178.86:8001/1:0:19:157F:41F:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="30912" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:78C0:3EC:1:C00000:0:0:0:" tvg-name="M+DEPORTESHD",M+DEPORTESHD
+#EXTVLCOPT:program=30912
+http://192.168.178.86:8001/1:0:19:78C0:3EC:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="10331" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:285B:401:1:C00000:0:0:0:" tvg-name="phoenix HD",phoenix HD
+#EXTVLCOPT:program=10331
+http://192.168.178.86:8001/1:0:19:285B:401:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="61305" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:EF79:3F9:1:C00000:0:0:0:" tvg-name="Kabel Eins Doku HD",Kabel Eins Doku HD
+#EXTVLCOPT:program=61305
+http://192.168.178.86:8001/1:0:19:EF79:3F9:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="21103" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:526F:41D:1:C00000:0:0:0:" tvg-name="QVC HD",QVC HD
+#EXTVLCOPT:program=21103
+http://192.168.178.86:8001/1:0:19:526F:41D:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="5504" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:1580:41F:1:C00000:0:0:0:" tvg-name="QVC ZWEI HD",QVC ZWEI HD
+#EXTVLCOPT:program=5504
+http://192.168.178.86:8001/1:0:19:1580:41F:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="4914" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:1332:3EF:1:C00000:0:0:0:" tvg-name="DF1 HD",DF1 HD
+#EXTVLCOPT:program=4914
+http://192.168.178.86:8001/1:0:19:1332:3EF:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="2000" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:1F:7D0:449:1:C00000:0:0:0:" tvg-name="INSIGHT TV UHD",INSIGHT TV UHD
+#EXTVLCOPT:program=2000
+http://192.168.178.86:8001/1:0:1F:7D0:449:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="4230" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:1F:1086:3EE:1:C00000:0:0:0:" tvg-name="QVC UHD",QVC UHD
+#EXTVLCOPT:program=4230
+http://192.168.178.86:8001/1:0:1F:1086:3EE:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="2" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:1F:2:40B:1:C00000:0:0:0:" tvg-name="UHD1 by ASTRA / HD+",UHD1 by ASTRA / HD+
+#EXTVLCOPT:program=2
+http://192.168.178.86:8001/1:0:1F:2:40B:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="12410" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:1F:307A:3F5:1:C00000:0:0:0:" tvg-name="RTL UHD",RTL UHD
+#EXTVLCOPT:program=12410
+http://192.168.178.86:8001/1:0:1F:307A:3F5:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="1" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:1F:1:40B:1:C00000:0:0:0:" tvg-name="SES UHD Demo Channel",SES UHD Demo Channel
+#EXTVLCOPT:program=1
+http://192.168.178.86:8001/1:0:1F:1:40B:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="48" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:1:30:5:85:C00000:0:0:0:" tvg-name="N24 DOKU",N24 DOKU
+#EXTVLCOPT:program=48
+http://192.168.178.86:8001/1:0:1:30:5:85:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="21108" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:5274:41D:1:C00000:0:0:0:" tvg-name="WELT HD",WELT HD
+#EXTVLCOPT:program=21108
+http://192.168.178.86:8001/1:0:19:5274:41D:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="38" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:1:26:F:85:C00000:0:0:0:" tvg-name="HGTV",HGTV
+#EXTVLCOPT:program=38
+http://192.168.178.86:8001/1:0:1:26:F:85:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="61206" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:EF16:421:1:C00000:0:0:0:" tvg-name="RTLup HD",RTLup HD
+#EXTVLCOPT:program=61206
+http://192.168.178.86:8001/1:0:19:EF16:421:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="61207" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:EF17:421:1:C00000:0:0:0:" tvg-name="VOXup HD",VOXup HD
+#EXTVLCOPT:program=61207
+http://192.168.178.86:8001/1:0:19:EF17:421:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="28652" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:6FEC:436:1:C00000:0:0:0:" tvg-name="Comedy Central HD",Comedy Central HD
+#EXTVLCOPT:program=28652
+http://192.168.178.86:8001/1:0:19:6FEC:436:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="10606" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:296E:45A:1:C00000:0:0:0:" tvg-name="Deluxe Rock HD",Deluxe Rock HD
+#EXTVLCOPT:program=10606
+http://192.168.178.86:8001/1:0:19:296E:45A:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="10706" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:29D2:45C:1:C00000:0:0:0:" tvg-name="Deluxe Lounge HD",Deluxe Lounge HD
+#EXTVLCOPT:program=10706
+http://192.168.178.86:8001/1:0:19:29D2:45C:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="10705" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:29D1:45C:1:C00000:0:0:0:" tvg-name="SERIEN + HD",SERIEN + HD
+#EXTVLCOPT:program=10705
+http://192.168.178.86:8001/1:0:19:29D1:45C:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="10704" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:29D0:45C:1:C00000:0:0:0:" tvg-name="Crime Time HD",Crime Time HD
+#EXTVLCOPT:program=10704
+http://192.168.178.86:8001/1:0:19:29D0:45C:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="10607" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:296F:45A:1:C00000:0:0:0:" tvg-name="Deluxe Rap HD",Deluxe Rap HD
+#EXTVLCOPT:program=10607
+http://192.168.178.86:8001/1:0:19:296F:45A:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="10603" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:296B:45A:1:C00000:0:0:0:" tvg-name="Deluxe Dance by Kontor HD",Deluxe Dance by Kontor HD
+#EXTVLCOPT:program=10603
+http://192.168.178.86:8001/1:0:19:296B:45A:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="10605" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:296D:45A:1:C00000:0:0:0:" tvg-name="Just Cooking HD",Just Cooking HD
+#EXTVLCOPT:program=10605
+http://192.168.178.86:8001/1:0:19:296D:45A:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="10604" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:296C:45A:1:C00000:0:0:0:" tvg-name="Deluxe Flashback HD",Deluxe Flashback HD
+#EXTVLCOPT:program=10604
+http://192.168.178.86:8001/1:0:19:296C:45A:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="10601" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:2969:45A:1:C00000:0:0:0:" tvg-name="Xplore HD",Xplore HD
+#EXTVLCOPT:program=10601
+http://192.168.178.86:8001/1:0:19:2969:45A:1:C00000:0:0:0:
+#EXTINF:-1 tvg-chno="10600" tvg-logo="http://192.168.178.86/images/default_picon.png" tvg-id="1:0:19:2968:45A:1:C00000:0:0:0:" tvg-name="One Terra HD",One Terra HD
+#EXTVLCOPT:program=10600
+http://192.168.178.86:8001/1:0:19:2968:45A:1:C00000:0:0:0:
